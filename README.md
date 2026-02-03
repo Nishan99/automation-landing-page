@@ -1,59 +1,134 @@
-# Shadcn/UI Landing Page Template
+🚀 AutomateFlow — Modern SaaS Landing Page
 
-## <a href="https://ui.shadcn.com/" target="_blank">ShadcnUI</a> + <a href="https://react.dev/" target="_blank">React</a> + <a href="https://www.typescriptlang.org/" target="_blank">TypeScript</a> + <a href="https://tailwindcss.com/" target="_blank">Tailwind</a>.
+⚡ A high-performance, fully responsive SaaS landing page built with Shadcn/UI, React, TypeScript, and Tailwind CSS.
+Designed for startups, developers, and automation platforms.
 
-![shadch-landing-page](https://github.com/leoMirandaa/shadcn-landing-page/assets/61714687/3ba7b51f-9589-4541-800a-5ab7cecad1b5)
+🌟 Live Preview
 
-Build your React landing page effortlessly with the required sections to your project. <a href="https://shadcn-landing-page.vercel.app/" target="_blank">Live Demo</a>
+👉 Live Website: Deploy on Vercel / Netlify for demo
+👉 Portfolio: https://www.nishanpoudel.com.np/
 
-## Sections
+👨‍💻 About The Developer
 
-- [x] Navbar
-- [x] Sidebar(mobile)
-- [x] Hero
-- [x] Sponsors
-- [x] About
-- [x] Stats
-- [x] How It Works
-- [x] Features
-- [x] Services
-- [x] Call-to-Action (CTA)
-- [x] Testimonials
-- [x] Team
-- [x] Pricing
-- [x] Newsletter
-- [x] Frequently Asked Questions(FAQ)
-- [x] Footer
+Nishan Paudel
+Frontend Developer • UI Engineer • SaaS Builder
 
-## Features
+🔗 LinkedIn: https://www.linkedin.com/in/nishandev/
 
-- [x] Fully Responsive Design
-- [x] User Friendly Navigation
-- [x] Dark Mode
-- [x] Meta tags
+🐙 GitHub: https://github.com/Nishan99
 
-## How to install
+🌐 Portfolio: https://www.nishanpoudel.com.np/
 
-1. Clone this repository:
+Passionate about building fast, scalable, and visually stunning web applications.
 
-```bash
-git clone https://github.com/leoMirandaa/shadcn-landing-page.git
-```
+✨ Project Highlights
 
-2. Go into project
+✅ Modern SaaS UI Design
+✅ Fully Responsive Layout
+✅ Dark & Light Mode Support
+✅ SEO Friendly Meta Tags
+✅ High Performance Components
+✅ Mobile Optimized UX
+✅ Clean Code Architecture
 
-```bash
-cd shadcn-landing-page
-```
+🧩 Built With
+Technology	Description
+⚛ React	Component-based UI framework
+🎨 Shadcn/UI	Accessible UI components
+🧠 TypeScript	Type-safe development
+💨 Tailwind CSS	Utility-first styling
+⚡ Vite / Next	Fast bundling & performance
+📂 Landing Page Sections
 
-3. Install dependencies
+✔ Navbar
+✔ Mobile Sidebar
+✔ Hero Section
+✔ Sponsors
+✔ About Company
+✔ Stats Counter
+✔ How It Works
+✔ Features Grid
+✔ Services Section
+✔ CTA Section
+✔ Testimonials
+✔ Team Members
+✔ Pricing Plans
+✔ Newsletter Signup
+✔ FAQ Accordion
+✔ Footer
 
-```bash
+🎯 Key Features
+
+🔥 Fully Responsive Design
+🌙 Dark / Light Theme Toggle
+🧭 Smooth Navigation UX
+⚡ Optimized Performance
+📱 Mobile Friendly
+🧩 Component Based Architecture
+🎨 Modern UI Animations
+
+🛠 Installation Guide
+
+Follow these steps to run locally 👇
+
+1️⃣ Clone Repository
+git clone https://github.com/Nishan99/automation-landing-page.git
+
+2️⃣ Enter Project Folder
+cd automation-landing-page
+
+3️⃣ Install Dependencies
 npm install
-```
 
-4. Run project
-
-```bash
+4️⃣ Run Development Server
 npm run dev
-```
+
+🚀 Open in Browser
+http://localhost:3000
+
+📸 Preview UI
+
+Beautiful SaaS layout with hero cards, pricing UI, testimonials, and responsive animations.
+
+✨ Optimized for desktop and mobile devices.
+
+🧠 Ideal For
+
+✔ SaaS Products
+✔ Startup Landing Pages
+✔ Developer Portfolios
+✔ Automation Platforms
+✔ UI/UX Projects
+✔ React Practice Projects
+
+
+
+🤝 Connect With Me
+
+Let’s build something amazing together 🚀
+
+💼 LinkedIn → https://www.linkedin.com/in/nishandev/
+
+🐙 GitHub → https://github.com/Nishan99
+
+🌐 Portfolio → https://www.nishanpoudel.com.np/
+
+⭐ Support The Project
+
+If you like this project:
+
+⭐ Star this repository
+🍴 Fork it
+📢 Share with developers
+
+💚 Built With Passion By Nishan Paudel
+
+If you'd like, I can also generate:
+
+✅ README badges (shields.io style)
+✅ Project banner header image text
+✅ GitHub social preview description
+✅ SEO optimized repo description
+✅ Contribution guidelines
+
+Just tell me 👍
